@@ -16,6 +16,7 @@ Wir sind eine deutsch-brasilianische Digital-Agentur mit Sitz in Hamburg und For
 | Bereich                     | Unsere Stärken                                                                 |
 |-----------------------------|---------------------------------------------------------------------------------|
 | **Individuelle Software**   | Laravel 11 • Livewire • Filament • SaaS-Lösungen • komplexe Buchungs- & Planungssysteme |
+| **iOS Entwicklung**         | Native iOS Apps • Swift • SwiftUI • App Store Deployment • Mobile-First Design |
 | **Webentwicklung & Design** | Tailwind CSS • Alpine.js • WordPress • Shopify • moderne, conversion-starke Designs |
 | **Automatisierung & KI**    | n8n Workflows • eigene KI-Tools (FlowAI) • Prozessautomatisierung • Chatbots     |
 | **Hosting & DevOps**        | Skalierbares Hosting • Docker • CI/CD • Performance-Optimierung                 |
