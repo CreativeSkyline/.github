@@ -1,4 +1,4 @@
-![Creative Skyline Banner](https://leads.creativeskyline.com/assets/app-logo/logo-type-light-mode.svg)
+![Creative Skyline Banner](https://creativeskyline.de/assets/app-logo/logo-type-light-mode.svg)
 
 ___
 
